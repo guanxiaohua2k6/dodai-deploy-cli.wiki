@@ -4,7 +4,7 @@ Welcome to the dodai-deploy-cli wiki!
 
 * ul
 
-* ol
+1. ol
 
 ```
 abcd
